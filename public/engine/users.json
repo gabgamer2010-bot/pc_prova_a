@@ -1,117 +1,204 @@
 [
     {
         "id": 1,
-        "name": "victoricoma",
-        "email": "victoricoma@icoma.com.br",
-        "photoUrl": "https://avatars.githubusercontent.com/u/31005408?v=4",
-        "senha": "123456",
+        "name": "André Oliveira",
+        "email": "andre@example.com",
+        "photoUrl": "https://i.pinimg.com/1200x/2c/e3/98/2ce398b6e5a2999258f2327bbbb72a73.jpg",
+        "senha": "1234567",
         "saldo": 3500,
         "pontos": 1000,
         "extrato": [
             {
                 "id": 1,
-                "data": "2024-06-01",
-                "descricao": "Compra no Supermercado",
-                "valor": -150.00
+                "data": "2026-11-01",
+                "descricao": "Compra de memória RAM",
+                "valor": -350.00
             },
             {
                 "id": 2,
-                "data": "2024-06-05",
-                "descricao": "Depósito em dinheiro",
-                "valor": 5200.00
+                "data": "2026-11-05",
+                "descricao": "Depósito na carteira",
+                "valor": 1500.00
             },
             {
                 "id": 3,
-                "data": "2024-06-10",
-                "descricao": "Pagamento de conta de luz",
-                "valor": -200.00
+                "data": "2026-11-10",
+                "descricao": "Compra de SSD",
+                "valor": -400.00
             }
         ]
     },
     {
         "id": 2,
-        "name": "lekaicoma",
-        "email": "lekaicoma@icoma.com.br",
-        "photoUrl": "https://media.licdn.com/dms/image/v2/C4D03AQHUEgrLDKYItA/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1579970950722?e=2147483647&v=beta&t=OJK_AA9LN72XfBDkmhU09hLYarrU1Drcupt5DXmUqBY",
-        "senha": "856923",
+        "name": "Bruno Ferreira",
+        "email": "bruno@example.com",
+        "photoUrl": "https://i.pinimg.com/736x/09/56/55/0956558ce4d3395f15eaaca51099f350.jpg",
+        "senha": "1234567",
         "saldo": 5200,
         "pontos": 1200,
         "extrato": [
             {
                 "id": 1,
-                "data": "2024-06-01",
-                "descricao": "Compra no Supermercado",
-                "valor": -150.00
+                "data": "2026-11-02",
+                "descricao": "Compra de placa de vídeo",
+                "valor": -2400.00
             },
             {
                 "id": 2,
-                "data": "2024-06-05",
-                "descricao": "Depósito em dinheiro",
-                "valor": 5200.00
+                "data": "2026-11-06",
+                "descricao": "Depósito na carteira",
+                "valor": 3000.00
             },
             {
                 "id": 3,
-                "data": "2024-06-10",
-                "descricao": "Pagamento de conta de luz",
-                "valor": -200.00
+                "data": "2026-11-12",
+                "descricao": "Compra de fonte",
+                "valor": -450.00
             }
         ]
     },
     {
         "id": 3,
-        "name": "anaicoma",
-        "email": "anaicoma@icoma.com.br",
-        "photoUrl": "https://scontent.cdninstagram.com/v/t51.82787-19/816615015_18633222136017283_5639255599317460151_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&ccb=7-5&_nc_sid=f7ccc5&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy45NDEuQzMifQ%3D%3D&_nc_ohc=izwmPbsd-TQQ7kNvwEBzTHX&_nc_oc=Adrw1yOrkRbdrJndthuaIBMASoK1I8GewdAMKRF2kRfBbYT0FI1AT5ag2o_3YcZoL6xidrI0EMi-gWQkXlrLofeT&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=frAbDfrtYDCpo3AyTbI5vw&_nc_ss=7b689&oh=00_AQR3vcpqfg9x92oMKaG3t1g3WoidSAy3g5lj8B75SiOqag&oe=6AE9999F",
-        "senha": "083309",
+        "name": "Camila Santos",
+        "email": "camila@example.com",
+        "photoUrl": "data:image/jpeg;base64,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",
+        "senha": "1234567",
         "saldo": 5300,
         "pontos": 2300,
         "extrato": [
             {
                 "id": 1,
-                "data": "2024-06-01",
-                "descricao": "Compra no Supermercado",
+                "data": "2026-11-03",
+                "descricao": "Compra de teclado mecânico",
                 "valor": -250.00
             },
             {
                 "id": 2,
-                "data": "2024-06-05",
-                "descricao": "Depósito em dinheiro",
-                "valor": 500.00
+                "data": "2026-11-07",
+                "descricao": "Depósito na carteira",
+                "valor": 1000.00
             },
             {
                 "id": 3,
-                "data": "2024-06-10",
-                "descricao": "Pagamento de conta de luz",
+                "data": "2026-11-13",
+                "descricao": "Compra de mouse gamer",
                 "valor": -120.00
             }
         ]
     },
     {
         "id": 4,
-        "name": "victoribatista",
-        "email": "victoribatista@icoma.com.br",
-        "photoUrl": "https://scontent.cdninstagram.com/v/t51.2885-19/327451113_1230477511182238_7176159373782133629_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&ccb=7-5&_nc_sid=f7ccc5&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=BXclJECB1aAQ7kNvwHyz3JU&_nc_oc=Ado1m47wWKbTJam69GyjUoPtZY34bGt6GDSScMuhWRsrffFoDNwt2_EDWmGpHAB1OpVzGY0S2cL_VYx4QgDW2eft&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b689&oh=00_AQSfXSYlZx8kGhHq2oHLo1GQhZg_jCPBuJE7STiDq5h4Lg&oe=6AE9B6E6",
-        "senha": "445566",
+        "name": "Felipe Ribeiro",
+        "email": "felipe@example.com",
+        "photoUrl": "https://i.pinimg.com/736x/38/e9/28/38e9282d9992b822f8ca1139214bd274.jpg",
+        "senha": "1234567",
         "saldo": 6200,
         "pontos": 520,
         "extrato": [
             {
                 "id": 1,
-                "data": "2024-06-01",
-                "descricao": "Compra no Supermercado",
-                "valor": -150.00
+                "data": "2026-11-04",
+                "descricao": "Compra de processador",
+                "valor": -1500.00
             },
             {
                 "id": 2,
-                "data": "2024-06-05",
-                "descricao": "Depósito em dinheiro",
-                "valor": 35.00
+                "data": "2026-11-08",
+                "descricao": "Depósito na carteira",
+                "valor": 2000.00
             },
             {
                 "id": 3,
-                "data": "2024-06-10",
-                "descricao": "Pagamento de conta de luz",
+                "data": "2026-11-14",
+                "descricao": "Compra de placa-mãe",
                 "valor": -800.00
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "name": "Lucas Martins",
+        "email": "lucas@example.com",
+        "photoUrl": "https://i.pinimg.com/736x/74/79/3f/74793fe4599fa085e65b604226bd63b8.jpg",
+        "senha": "1234567",
+        "saldo": 4500,
+        "pontos": 850,
+        "extrato": [
+            {
+                "id": 1,
+                "data": "2026-11-05",
+                "descricao": "Compra de gabinete gamer",
+                "valor": -350.00
+            },
+            {
+                "id": 2,
+                "data": "2026-11-09",
+                "descricao": "Depósito na carteira",
+                "valor": 1200.00
+            },
+            {
+                "id": 3,
+                "data": "2026-11-15",
+                "descricao": "Compra de water cooler",
+                "valor": -500.00
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "name": "Rafael Costa",
+        "email": "rafael@example.com",
+        "photoUrl": "https://i.pinimg.com/736x/8d/09/06/8d09065828a116bd078bebbe395d4014.jpg",
+        "senha": "1234567",
+        "saldo": 2800,
+        "pontos": 620,
+        "extrato": [
+            {
+                "id": 1,
+                "data": "2026-11-06",
+                "descricao": "Compra de headset",
+                "valor": -200.00
+            },
+            {
+                "id": 2,
+                "data": "2026-11-10",
+                "descricao": "Depósito na carteira",
+                "valor": 800.00
+            },
+            {
+                "id": 3,
+                "data": "2026-11-16",
+                "descricao": "Compra de SSD NVMe",
+                "valor": -450.00
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "name": "Pedro Almeida",
+        "email": "pedro@example.com",
+        "photoUrl": "https://i.pinimg.com/736x/f6/cf/71/f6cf7116fca6c74469c68192b229b8f4.jpg",
+        "senha": "1234567",
+        "saldo": 7200,
+        "pontos": 1500,
+        "extrato": [
+            {
+                "id": 1,
+                "data": "2026-11-07",
+                "descricao": "Compra de monitor gamer",
+                "valor": -1200.00
+            },
+            {
+                "id": 2,
+                "data": "2026-11-11",
+                "descricao": "Depósito na carteira",
+                "valor": 3500.00
+            },
+            {
+                "id": 3,
+                "data": "2026-11-17",
+                "descricao": "Compra de placa de vídeo",
+                "valor": -2800.00
             }
         ]
     }
