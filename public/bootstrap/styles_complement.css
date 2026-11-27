@@ -1,6 +1,164 @@
-/* Imagem de fundo da Nexus Hardware */
-/* Imagem de fundo da Nexus Hardware */
-body{
+
+
+body {
     background-image: url(../assets/imagemdefundowebsiteOFICIAL.jfif);
     background-size: cover;
+    background-attachment: fixed;
+    background-color: #05070A;
+    color: white;
+}
+
+.navbar {
+    border-bottom: 2px solid #00BFFF;
+    box-shadow: 0 0 15px #00BFFF;
+}
+
+
+.navbar-brand {
+    color: #00BFFF;
+    text-shadow: 0 0 10px #00BFFF;
+}
+
+
+.card {
+    background-color: #101820;
+    border: 1px solid #00BFFF;
+    border-radius: 10px;
+    box-shadow: 0 0 8px #003B55;
+}
+
+
+.card:hover {
+    box-shadow: 0 0 15px #00BFFF;
+}
+
+
+.card-title {
+    color: #00BFFF;
+}
+
+.card-text {
+    color: #FFFFFF;
+}
+
+
+.card-img-top {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    background-color: #FFFFFF;
+}
+
+
+.carousel {
+    border: 2px solid #00BFFF;
+    border-radius: 10px;
+    box-shadow: 0 0 15px #00BFFF;
+}
+
+.carousel-item img {
+    height: 400px;
+    object-fit: contain;
+    background-color: #101820;
+}
+
+
+.btn {
+    border: 1px solid #00BFFF;
+    border-radius: 6px;
+}
+
+
+.btn:hover {
+    box-shadow: 0 0 12px #00BFFF;
+}
+
+
+.offcanvas {
+    border-left: 2px solid #00BFFF;
+}
+
+
+.form-control {
+    background-color: #101820;
+    color: white;
+    border: 1px solid #00BFFF;
+}
+
+
+.form-control:focus {
+    background-color: #101820;
+    color: white;
+    box-shadow: 0 0 8px #00BFFF;
+}
+
+
+.nav-tabs {
+    border-bottom: 2px solid #00BFFF;
+}
+
+
+.list-group-item {
+    background-color: #101820;
+    color: white;
+    border: 1px solid #00BFFF;
+}
+
+
+#login-img img {
+    border-radius: 10px;
+}
+
+
+#login-name {
+    color: #00BFFF;
+    font-size: 25px;
+}
+
+
+.card-footer {
+    border-top: 1px solid #00BFFF;
+}
+
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: #007BFF;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    box-shadow: 0 0 15px #00BFFF;
+    transition: 0.3s;
+    animation: pulsar 2s infinite;
+}
+
+
+.carousel-control-prev:hover .carousel-control-prev-icon,
+.carousel-control-next:hover .carousel-control-next-icon {
+    transform: scale(1.2);
+    background-color: #00BFFF;
+}
+
+
+.carousel-item {
+    transition: transform 1s ease-in-out;
+}
+
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: #007BFF;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    opacity: 1;
+    transition: 0.3s;
+}
+
+
+.carousel-control-prev:hover .carousel-control-prev-icon,
+.carousel-control-next:hover .carousel-control-next-icon {
+    background-color: #00BFFF;
+    box-shadow: 0 0 25px #00BFFF;
+    transform: scale(1.3);
 }
